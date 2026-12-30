@@ -1,0 +1,6 @@
+plugin = "kodvo.c-cpp"
+version = "1.0.0"
+digest = "b300e665515cf3daf89025d2fa81a13d71f43d15968095da5187c6273bc803c8"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "66b3bbcd3e0d56b9fa0e80305802a165b3a68a514f67c5bc1c07f982379289d324a6a5ad00dbff8987969ccf905a7a4f86655de5033e46c08fa92bce271a0109"

@@ -1,0 +1,6 @@
+plugin = "kodvo.db-sqlserver"
+version = "1.0.0"
+digest = "d16853a94d5392870d8cd2cfad50d5c7fa90510dd99fd1cbd91d5d1e04ec33c5"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "ca30d999a5699ceab2640a90740c2b154a307c6a5a3ea49e9e86ec81ae9654bc8b3293f42e498f91d5edc59cb96b4c2b6ed737b2562139b2d857104a3bb1f308"

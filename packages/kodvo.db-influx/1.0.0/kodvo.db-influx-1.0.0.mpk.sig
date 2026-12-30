@@ -1,0 +1,6 @@
+plugin = "kodvo.db-influx"
+version = "1.0.0"
+digest = "38c8e89e8792b42649911eb697d963cdc708a6b8c43e1191ece2082d0391dc33"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "cff0eef628e2a2420d5a117a26d1181c63e84068c7141e92e53738c19a4f380a3c0573b2b1d9d528087f90b76a983185ea8eae259f6bf6843cd80b0702fdab0f"

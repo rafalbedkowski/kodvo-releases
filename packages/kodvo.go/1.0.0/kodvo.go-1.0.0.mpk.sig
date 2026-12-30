@@ -1,0 +1,6 @@
+plugin = "kodvo.go"
+version = "1.0.0"
+digest = "9399da027e74fabe0376fdf3af453bc2e8561de37f29c0bf16107e16c99c3908"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "9ce7d369852b51329610b012c678cab07b5fcabc1084c47fed21d217226afebcea7809ccb69b3513f900d3efe9dbfef58bce1cf8fb088e90f119dff54ce66c09"

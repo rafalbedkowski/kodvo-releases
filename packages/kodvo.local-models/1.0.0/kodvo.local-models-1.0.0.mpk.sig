@@ -1,0 +1,6 @@
+plugin = "kodvo.local-models"
+version = "1.0.0"
+digest = "45fe4ab75d5abd9405b212b9a3a986ef24e58ce90d495b6fa3410c42ce9c6c8a"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "6980a9f882152a7e0ff8070c56a15da41b012f0dbd799b0be0541dbc63db1a5bd401d9801897cb45ae5355aba288090d7c98ab9a0aef9302231fe7e884c4d408"

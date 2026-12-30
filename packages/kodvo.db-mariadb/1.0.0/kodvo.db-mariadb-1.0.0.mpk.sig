@@ -1,0 +1,6 @@
+plugin = "kodvo.db-mariadb"
+version = "1.0.0"
+digest = "9d21b483cb8017808e0fd2595d9c16370c6b7c1fee4f1e87d1e22b0be0331f18"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "0f20d111abbda36aa9355dc914403fd79b0ee15b2a4681c499bde9040a3eb0cf711ef212b719dbc38dddd64a427cda36d08f8b129ff8ed3ca3d14ec55b08b50e"

@@ -1,0 +1,6 @@
+plugin = "kodvo.cloud"
+version = "1.0.0"
+digest = "5f0273842da8ef03e8dfd2a1800bc3175190ca4f423de4ceb8f64c77465f74e8"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "c3d6f1cfe4ccc005bf1e0bc5cd1ff598e8cb43fe71cd7dca10e7374783fbc744b39338cc6c0a8a8e759d90eb420b8985af33f5df31f4c3c2d54ad121043e0306"

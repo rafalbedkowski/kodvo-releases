@@ -1,0 +1,6 @@
+plugin = "kodvo.api-client"
+version = "1.0.0"
+digest = "bbadd936c0857ea28a813dea0a29dec0033b3d85063dd1df5694f08474e5e13a"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "87f96a621d8211d525bb074d8c1a74cca730628458eff9f974884c71d64d97db852cd4ce8265ecd066c7df7d060d64d3c803e7a7be0545ab7919a0d04e659304"

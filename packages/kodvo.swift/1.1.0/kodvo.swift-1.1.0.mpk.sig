@@ -1,0 +1,6 @@
+plugin = "kodvo.swift"
+version = "1.1.0"
+digest = "3c909352c0ec6abc480c0bb073812ae62fc48c6a1cbcee53611cf291d0bcdadf"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "afe04b11fb9b60218de0c9b403a5077d6590a43c04e4b74a8926a998918798e2452815a740725a108028b173ca4352763d49c90a445b1158c78d4c9fc593e609"

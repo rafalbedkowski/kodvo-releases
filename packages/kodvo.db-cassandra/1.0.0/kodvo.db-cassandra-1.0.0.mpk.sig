@@ -1,0 +1,6 @@
+plugin = "kodvo.db-cassandra"
+version = "1.0.0"
+digest = "31085d78e3aa3de023efe5d1d0f67945aa4f379082c8773430e3412369391c77"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "816ff3e96db0d826a934665cb1bc07969da79165a36a1b35b472f1ceea27508f9363917bba223134b1f6adfe58f1783672e7d3cedeed6795cb4385c7bc7fd002"

@@ -1,0 +1,6 @@
+plugin = "kodvo.ruby"
+version = "1.0.0"
+digest = "f14ade2adbbfc93bee6da8c3340d05b0d2953718699fc009aa7de9fbfe2c3cb3"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "d75c453f72433d3b301c0853348536b047d962a500191be3be34ba5da409b6b9980b1a9e9c8f929927a46d6892c045678f6c8fd05b556711491cf8d23098500b"

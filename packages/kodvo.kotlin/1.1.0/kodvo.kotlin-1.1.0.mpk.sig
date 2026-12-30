@@ -1,0 +1,6 @@
+plugin = "kodvo.kotlin"
+version = "1.1.0"
+digest = "59bc5b2c157c62ff7d4bd128af8c0c0bcae176f6f0770bd4a4db5276191202fa"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "d00118e187eeeb2a2d4b312efb773bfbcd274b9b6cc6467811160300069803f687c9c98496153555b4ace402efe43dd3656e99cfccb9ab8324b64502304a430d"

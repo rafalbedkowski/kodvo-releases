@@ -1,0 +1,6 @@
+plugin = "kodvo.db-mongodb"
+version = "1.0.0"
+digest = "6eb0c555765f6d3d2510a09b0e415b4c23029004819b110a71060627921ff302"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "c4dcf2a814b2638b74847013367e125f16d9b35a68f17912e591e2b38e1283161c1c9fec1d4f3ba0d23145b47e73b04e4152cbba3ce4bfdff47babfd5f01340b"

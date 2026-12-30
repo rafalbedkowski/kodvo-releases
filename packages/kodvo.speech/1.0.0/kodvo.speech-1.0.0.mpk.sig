@@ -1,0 +1,6 @@
+plugin = "kodvo.speech"
+version = "1.0.0"
+digest = "ea810f38083bc732c55661c85ded7789ecf7454938a4756683ac1aacfa466677"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "010e667171c0aaf46ad7b7bedc11e928447a3abc924b8ad692afa8407f75f0f1301e0bf429e6b0582339ded3996c37162fbe60f7bb3a5a17f95c3845e70f5e06"

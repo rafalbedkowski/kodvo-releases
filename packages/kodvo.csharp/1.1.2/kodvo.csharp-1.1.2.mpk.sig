@@ -1,0 +1,6 @@
+plugin = "kodvo.csharp"
+version = "1.1.2"
+digest = "1258f4239211652a9b281e1d7ba71c43d9e24501980430dc920efe06ea62d696"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "c9b3cd7b00ac9485e2485b5d5e0368ba6620d4848700de084bf6e5225350fcadd69ba6090eaa9f92ceb8fb537af0d30e8fa94745e6bac17bd8c76bcf7e8c0201"

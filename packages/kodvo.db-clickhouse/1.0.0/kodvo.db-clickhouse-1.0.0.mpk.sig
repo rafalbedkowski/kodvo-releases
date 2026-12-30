@@ -1,0 +1,6 @@
+plugin = "kodvo.db-clickhouse"
+version = "1.0.0"
+digest = "e6f13dcca9d7c771190636fd5975f968621494cd967b99fc2056232cd4de8a93"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "d1f30236dc1c2d9785544aee1a2388a7f38a4d6ceae61e13817d399d931f1c328e1e2c7464a80e3937c2950e774f307e95bd6f98557d9bbaa84384fd3f7fe00c"

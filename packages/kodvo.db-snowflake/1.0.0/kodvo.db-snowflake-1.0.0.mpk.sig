@@ -1,0 +1,6 @@
+plugin = "kodvo.db-snowflake"
+version = "1.0.0"
+digest = "ee6534e8748dc6ee75f2642774a63b9b8bc67149e5c0c2efa03e1f945ac567af"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "a232e2c2adca53c8ef9da12b2fe13165c1bc611aa0df0b7fe7d99e35499baa168196861e606ddbd43f0ec3f3db80b36652e82ee9641bdf17bf7e64583ef60c05"

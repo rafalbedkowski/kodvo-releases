@@ -1,0 +1,6 @@
+plugin = "kodvo.db-redis"
+version = "1.0.0"
+digest = "dd77693c586e96bcecefcf4625cf4e70e36bff87ff1f7a769100c7708a41b281"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "80021dfa76ff63e6f0019d6cc55f6e98d87ab63779a5665bcf4baf93d33528a4ec90994ff1d21f6f0c5a3f2de5c34c726c8fa9c2a98f5ce3406dbee55ef9bd03"

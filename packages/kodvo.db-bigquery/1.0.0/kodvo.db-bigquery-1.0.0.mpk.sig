@@ -1,0 +1,6 @@
+plugin = "kodvo.db-bigquery"
+version = "1.0.0"
+digest = "185c09496bff6cb293a778abde88361b1f469967c38b165a2b77b0f43213c980"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "92b6db12843e6f8f94d678fe95eb93e1780e9e3ab73c7380b00700a2fa5fbe7ddb0945c220852cbc54b4191a7765fa4e2c98bf34029e3767c26950ab15e35b0b"

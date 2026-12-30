@@ -1,0 +1,6 @@
+plugin = "kodvo.db-db2"
+version = "1.0.0"
+digest = "f4e6f6598ee11a20025d2e94e23afe0ec8ccbd30752dab7bb980b36c5e793266"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "8c23fc3e7d00a9039302bc410eca54e5bd977a36873fdacd86d3b0986bca2c401e5ba817357df672c619680c4018ca2be6f16de2308c2c8655adde7706743904"

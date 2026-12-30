@@ -1,0 +1,6 @@
+plugin = "kodvo.db-firebird"
+version = "1.0.0"
+digest = "679b07600ebdfa4661ce808a07bf89a2676a810189d192bc7e240a43cf338899"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "20d74699dd5912e5a46b83ed2fde70ca9e9d599caff7f6283f76f971f7e3c7487d7c4fb959379ef6d5d097f2f60b4200084a94862386f4f1e43fec050697d902"

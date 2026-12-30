@@ -1,0 +1,6 @@
+plugin = "kodvo.db-elastic"
+version = "1.0.0"
+digest = "acd3b18020a19a483117d6f1e5ec2f0263238e0b7938c28253040c3bca4a8e2f"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "946a2da1efb713c8aa8887d29fc72e122116c0178ee80821bd9db12ff87d782ff566e9dae5c05f98fced849470515718ca14f4a4b0b5eb3255e9c81f01558f0f"

@@ -1,0 +1,6 @@
+plugin = "kodvo.shell"
+version = "1.0.0"
+digest = "f4ed994e6d276a2419a2fec489fc969068e1cf7451deb70fccc9d5e39b793cae"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "06cd50ae7eff3093ba0c7c15e77dbda49d3d042f386b7a56e1889ddd2df8fa087f3385ddb3536c03a226ca1adcb94313311362043446fb27126c6ba83909450f"

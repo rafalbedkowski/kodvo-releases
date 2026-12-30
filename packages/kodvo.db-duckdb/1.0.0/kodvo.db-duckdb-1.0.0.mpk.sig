@@ -1,0 +1,6 @@
+plugin = "kodvo.db-duckdb"
+version = "1.0.0"
+digest = "8c669d01a02dcaff8954084a529bfbdade9a6ec59c2c31fdfff6cee984ba42e0"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "0a27591341c5a7b9f0cf3dd29b53c5be3528d3007cf6fb3578ba522a35c795bde2c8c0ad0520866645194668828d5cd7cfc23333ba8b63621103289f3ec6d105"

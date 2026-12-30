@@ -1,0 +1,6 @@
+plugin = "kodvo.java"
+version = "1.1.0"
+digest = "ef09ed398717c5943fb0f1e4c66bed93f78f0fc9bf55d3ad1bd3f47ea08c5d94"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "b557680ac50acd19c82864f9fc10fb073015fa8e5a4556c332b3c7b5f2dcba4b6032a1344ec9e559e76e7099e982bb677377ca9e72d37965bcbe1d795777e200"

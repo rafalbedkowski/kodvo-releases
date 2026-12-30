@@ -1,0 +1,6 @@
+plugin = "kodvo.db-trino"
+version = "1.0.0"
+digest = "6076ea337b39ca8719c7c5acbb397363712874fcef4d955fc52d936df61ddf0d"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "b22e92cdca0ff4a01e502c1c845f95c407527299716e7ca48fdd5292f95553e87b2209cb12f7a987d018cff75d717fcd1cab248c8840936d9cbf65ed85ccc60c"

@@ -1,0 +1,6 @@
+plugin = "kodvo.php"
+version = "1.2.0"
+digest = "507db44b936f7a8ebb58bd15f4c9262d6d8d590a7c9cf69a282c2615dcac57a9"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "d44edff88c72354796ae5c456496e74afc1d6702cbd8298cc5786833ef86f9ee909e53a530438511d95f4875434b523d5f7cde73ed34ce7d55091762c3aba30d"

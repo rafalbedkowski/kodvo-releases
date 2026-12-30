@@ -1,0 +1,6 @@
+plugin = "kodvo.xml"
+version = "1.0.0"
+digest = "fbfacf5510a9487213bb3019417600e027340c8a61d7aaef82182c85e29d0db5"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "acee07442d1638f058cbd81741d21f016f1cba89df8a6b2513e1930354214e00e7b54879ac4624308ec2298c2bccccba6f69b648db6a297b965f2d067686e30d"

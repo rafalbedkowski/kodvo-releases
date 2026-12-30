@@ -1,0 +1,6 @@
+plugin = "kodvo.db-mysql"
+version = "1.0.0"
+digest = "062ba41b87adf6c444519dc9c183fa3f6186a306334403c68a04fccb511f43a3"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "bdd5168ae3e4d8581e53ee7072eb017434ed7dd2e4ef8a4d47536e76fc23c2b37e74d298d057e0b07bfe84440cb84df6cb23b5d1832f29e40c069bfe2bb8b70e"

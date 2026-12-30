@@ -1,0 +1,6 @@
+plugin = "kodvo.containers"
+version = "1.0.0"
+digest = "cc472cf20e4f74313e81999032a3ebac1cf1cdd4e5412bde06a9d373fe6d2988"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "6ed33953da1d0278d3a448f34ddaa546bb2eab130f28ea2becc784dc4548b78a430d5e5c57a6aa0d4dca1a8d10ac00af933c0b7d43b1588148997a06370c1a05"

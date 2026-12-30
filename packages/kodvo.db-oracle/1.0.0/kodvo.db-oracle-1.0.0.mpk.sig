@@ -1,0 +1,6 @@
+plugin = "kodvo.db-oracle"
+version = "1.0.0"
+digest = "5e8f35e819dbbc99dc0cf5652073ef0466c012397c2a2ef4d40e42c49997d270"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "4f3a309a7020f471646d0f8ada520758d356895c1db3f9c7285937c761df2f39dcac9f80b4299c5b3d2965b1add92733d753ffc0951174a7e26d7197cace8b06"

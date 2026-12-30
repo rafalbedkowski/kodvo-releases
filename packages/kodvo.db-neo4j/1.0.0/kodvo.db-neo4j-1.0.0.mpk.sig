@@ -1,0 +1,6 @@
+plugin = "kodvo.db-neo4j"
+version = "1.0.0"
+digest = "0f1451383419be216a5b2862caf50e377ec718d623c19e903a3e1cfcdf54ec15"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "9840dc2182b19ec84740e775555cd95f5234ca7f76e5d01719c4f1ff1674b0d84c65a54833096020693e2b318f7bae0157e72b52cdebfb720e0aca00e4730202"

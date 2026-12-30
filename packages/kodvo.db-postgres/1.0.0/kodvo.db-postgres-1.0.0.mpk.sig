@@ -1,0 +1,6 @@
+plugin = "kodvo.db-postgres"
+version = "1.0.0"
+digest = "3c15cf60fcfb05b0d2d34dc09e0575629f12a087ca57eeaa23f7eb854e05450e"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "fc2bce53be07bd626105a71a7f803c575f44e3f721eca647eed1c35cb9437eca59748bce80ec275a722299b2d8dafa3071154ba85f054262929fde498878370c"

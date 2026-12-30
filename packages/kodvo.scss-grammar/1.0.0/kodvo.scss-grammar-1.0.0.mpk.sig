@@ -1,0 +1,6 @@
+plugin = "kodvo.scss-grammar"
+version = "1.0.0"
+digest = "ae993aab57a56267d2cf28bcd5cc6f51702fec82626a16aa1d692306690155d3"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "3e25cb01a17a288d10f286b35c81d36a9a44c17397dbbbca663bfc2e346c829e90e75ecd61353243ae7cbcda775fffa3f529a3c66ad524363f4e3c9153996f0e"

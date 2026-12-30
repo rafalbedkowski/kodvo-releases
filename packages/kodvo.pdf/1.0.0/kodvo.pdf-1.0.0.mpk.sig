@@ -1,0 +1,6 @@
+plugin = "kodvo.pdf"
+version = "1.0.0"
+digest = "54d26a0ab3c16e50fd677cd305f2279947caf8dd2759fa75be952970f755454f"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "0cd753d700cda14b2744f0f2a00c49b62d8181ce58e0b286a4a8332cda99ab270a2f3c52ffedf7c0819e2a78d0a581a402955c7cc8cff5c82bad9df59cd7f205"

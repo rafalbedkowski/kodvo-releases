@@ -1,0 +1,6 @@
+plugin = "kodvo.diagnostics"
+version = "1.0.0"
+digest = "3c30cc8314f24d62da43a1e817b8752a6055c5488f3b293eea5cc4271a0c5325"
+publisher = "kodvo"
+public_key = "7fb0aac2cd1dd95201ef856a41de6145ab4bafed6c8448f93108a28d6bec9a51"
+signature = "d0505d1f1031df9ce3209247e5ec2e4c29b87458c4ef93180a062e0f73f67090c0c2df1b38b88619ff009a9f35863f0cab4b7e066ff4e4287e1ae95b8ff24704"
