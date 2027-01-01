@@ -33,8 +33,17 @@ o każdej zmianie. Edytor, debuger, Git, bazy danych, testy i AI w jednym oknie.
 | System | Najnowsze wydanie |
 | --- | --- |
 | Linux, 64-bitowy Intel lub AMD (x86_64), glibc 2.35 lub nowszy, na przykład Ubuntu 22.04 | [0.2.3](https://github.com/rafalbedkowski/kodvo-releases/releases/latest) |
-| macOS, procesor Apple | Jeszcze niewydane |
+| macOS, procesor Apple | [0.2.4](https://github.com/rafalbedkowski/kodvo-releases/releases/latest) |
 | Windows, x64 | Jeszcze niewydane |
+
+### Instalacja na Macu
+
+Pobierz `kodvo-setup-…-macos-aarch64.zip`, otwórz go, a potem otwórz
+**Install Kodvo** i wybierz języki oraz narzędzia. Aplikacja jest podpisana
+i sprawdzona przez Apple.
+
+Jeśli chcesz sam program, pobierz `kodvo-…-macos-aarch64.zip`, otwórz go
+i przenieś **Kodvo** do folderu **Aplikacje**.
 
 ### Instalacja na Linuksie
 
@@ -66,6 +75,12 @@ paczki i uruchom
 
 ```sh
 sha256sum --check --ignore-missing SHA256SUMS-linux-x86_64
+```
+
+Na Macu:
+
+```sh
+shasum -a 256 --check --ignore-missing SHA256SUMS-macos-aarch64
 ```
 
 ## Zgłaszanie problemów
